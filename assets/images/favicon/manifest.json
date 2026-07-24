@@ -1,0 +1,7 @@
+{
+    "name": "Hi Tech Shoppy",
+    "version": "1.0",
+    "manifest_version": 2,
+    "description": "A description of my app",
+    "permissions": []
+}
