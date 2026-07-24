@@ -193,7 +193,7 @@
     content: '';
     width: 178px;
     height: 178px;
-    background-image: url(../images/resources/plus-pattern.png);
+    background-image: url(../../images/resources/plus-pattern.png);
     background-position: left top;
     opacity: 0.2;
     position: absolute;
@@ -221,7 +221,7 @@
     padding-top: 67px;
     padding-bottom: 67px;
     background-color: #222;
-    background-image: url(../images/resources/process-bg-1-1.jpg);
+    background-image: url(../../images/resources/process-bg-1-1.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center center;
@@ -334,7 +334,7 @@
     content: '';
     width: 178px;
     height: 178px;
-    background-image: url(../images/resources/plus-pattern.png);
+    background-image: url(../../images/resources/plus-pattern.png);
     background-position: left top;
     opacity: 0.2;
     position: absolute;
@@ -499,7 +499,7 @@
     content: '';
     width: 178px;
     height: 178px;
-    background-image: url(../images/resources/plus-pattern.png);
+    background-image: url(../../images/resources/plus-pattern.png);
     background-position: left top;
     opacity: 0.2;
     position: absolute;

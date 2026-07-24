@@ -33,16 +33,16 @@
 -1 imported styles
 */
 @import url("https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800,900|Open+Sans:400,600,700,800|Work+Sans:300,400,500,600,700,800,900");
-@import url("bootstrap.min.css");
-@import url("animate.css");
-@import url("font-awesome.min.css");
-@import url("owl.carousel.css");
-@import url("owl.theme.default.min.css");
-@import url("bootstrap-select.min.css");
-@import url("jquery.bootstrap-touchspin.css");
-@import url("nouislider.css");
-@import url("nouislider.pips.css");
-@import url("magnific-popup.css");
+@import url("vendor/bootstrap.min.css");
+@import url("vendor/animate.css");
+@import url("vendor/font-awesome.min.css");
+@import url("vendor/owl.carousel.css");
+@import url("vendor/owl.theme.default.min.css");
+@import url("vendor/bootstrap-select.min.css");
+@import url("vendor/jquery.bootstrap-touchspin.css");
+@import url("vendor/nouislider.css");
+@import url("vendor/nouislider.pips.css");
+@import url("vendor/magnific-popup.css");
 @import url("../plugins/cameron-icon/style.css");
 /*
 -2 miscelnious styles
@@ -2431,7 +2431,7 @@ touch-action: pan-x pan-y;
   opacity: 1;
 }
 .testimonials-style-one.home-page-two {
-  background: #222222 url(/images/background/testi-bg-1-1.jpg) center center no-repeat fixed;
+  background: #222222 url(../images/background/testi-bg-1-1.jpg) center center no-repeat fixed;
   background-size: cover;
   position: relative;
 }
@@ -2834,7 +2834,7 @@ touch-action: pan-x pan-y;
   background-color: #181D4E;
 }
 .pricing-style-one.pricing-page .single-pricing-style-one.popular-pricing .top-block:before {
-  background-image: url(./images/resources/price-feature-btn-2.png);
+  background-image: url(../images/resources/price-feature-btn-2.png);
 }
 
 .single-pricing-style-one.popular-pricing .top-block {
@@ -2844,7 +2844,7 @@ touch-action: pan-x pan-y;
   content: '';
   width: 39px;
   height: 52px;
-  background-image: url(./images/resources/price-feature-btn.png);
+  background-image: url(../images/resources/price-feature-btn.png);
   background-repeat: no-repeat;
   background-position: 0 0;
   position: absolute;
